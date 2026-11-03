@@ -1,31 +1,30 @@
 # Sparky Venture Labs
 
-The lab under [Circuvo](https://github.com/circuvo) where things actually get built — iOS apps, macOS tools, and open-source utilities from the world of AV integration and homelab tinkering.
+Smart-home, AV and network integration in Orlando, FL, and the software that goes with it.
 
-App source stays private. What's public here is meant to be genuinely useful to other developers, integrators, and homelab folks.
+I design, install and program Savant, Control4, Crestron and URC systems, build the UniFi
+networks they run on, and when a device isn't supported I write the profile or the driver for it. I also build
+iOS apps and Mac tools.
 
-### Homelab & AV Automation
+**Start with the [showcase](https://github.com/Sparky-Venture-Labs/showcase):** write-ups of the Savant
+integrations, UniFi, Mac and hardware work. What the problem was, what I built, and how it turned out.
 
-| Repo | What it is |
-|---|---|
-| [homelab-runbook](https://github.com/Sparky-Venture-Labs/homelab-runbook) | Battle-tested commands for a homelab + high-end AV install — UniFi Access, Savant, networking, 3D printing, automation |
-| [unifi-configs](https://github.com/Sparky-Venture-Labs/unifi-configs) | Sanitized UniFi VLAN layouts, firewall rules, and access-control scripts |
-| [savant-snippets](https://github.com/Sparky-Venture-Labs/savant-snippets) | Savant programming snippets, sclibridge state commands, and device integrations |
-
-### macOS Tools
+### Code you can use
 
 | Repo | What it is |
 |---|---|
-| [mac-automations](https://github.com/Sparky-Venture-Labs/mac-automations) | Background automations with launchd + fswatch — auto-unzip downloads, screenshot organizer |
-| [dot-files](https://github.com/Sparky-Venture-Labs/dot-files) | Apple Silicon Mac setup — zsh config, Brewfile, macOS defaults |
+| [mac-automations](https://github.com/Sparky-Venture-Labs/mac-automations) | Two macOS background jobs: safe auto-unzip of downloads, and a screenshot organizer |
+| [dot-files](https://github.com/Sparky-Venture-Labs/dot-files) | My Apple Silicon Mac setup: zsh, Brewfile, git config, macOS defaults |
+| [ios-build-scripts](https://github.com/Sparky-Venture-Labs/ios-build-scripts) | Build and run on a simulator by UDID, flatten App Store icons, fix the XcodeGen tiny-window launch |
+| [ios-app-templates](https://github.com/Sparky-Venture-Labs/ios-app-templates) | A few drop-in SwiftUI views and extensions, no dependencies |
 
-### iOS Development
+### Apps
 
-| Repo | What it is |
-|---|---|
-| [ios-build-scripts](https://github.com/Sparky-Venture-Labs/ios-build-scripts) | Command-line tools for building and shipping iOS apps |
-| [ios-app-templates](https://github.com/Sparky-Venture-Labs/ios-app-templates) | Reusable SwiftUI components and extensions — drop-in, no dependencies |
+- **Printer Studio:** starting 3D printer settings for iPhone and iPad.
+  [App Store](https://apps.apple.com/us/app/printer-studio/id6779811553)
+- **Crewnyx:** crew management for AV, low-voltage and security companies. Coming soon at
+  [crewnyx.com](https://crewnyx.com).
 
----
+App source code and client work stay private.
 
-Built in Orlando, FL · [sparkyventurelabs.com](https://sparkyventurelabs.com)
+[sparkyventurelabs.com](https://sparkyventurelabs.com) · support@sparkyventurelabs.com · Part of [Circuvo](https://github.com/Circuvo)
