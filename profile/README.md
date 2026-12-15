@@ -22,9 +22,11 @@ integrations, UniFi, Mac and hardware work. What the problem was, what we built,
 
 - **Printer Studio:** starting 3D printer settings for iPhone and iPad.
   [App Store](https://apps.apple.com/us/app/printer-studio/id6779811553)
+- **WirePlan:** turns an AV equipment list into rack elevations, wiring diagrams and a cable schedule on the Mac.
+  Coming soon at [wireplanav.com](https://wireplanav.com).
 - **Crewnyx:** crew management for AV, low-voltage and security companies. Coming soon at
   [crewnyx.com](https://crewnyx.com).
 
-App source code and client work stay private.
+App source code, Savant programming and client work stay private.
 
 [sparkyventurelabs.com](https://sparkyventurelabs.com) · support@sparkyventurelabs.com · Part of [Circuvo](https://github.com/Circuvo)
